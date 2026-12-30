@@ -1,4 +1,4 @@
-import { definePlugin } from "@mailflare/plugin-sdk";
+import { definePlugin } from "@genius/workspace-plugin-sdk";
 
 /**
  * The Calls app: meeting rooms and the `meetings` service other apps ask for a link. A

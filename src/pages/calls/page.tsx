@@ -3,9 +3,9 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
-import { Alert, Button, confirmDestructive, DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger, EmptyState, List, ListRow, SkeletonRows } from "@mailflare/plugin-sdk/host/design-system";
-import { ChevronDown, Phone } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
+import { Alert, Button, confirmDestructive, DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger, EmptyState, List, ListRow, SkeletonRows } from "@genius/workspace-plugin-sdk/host/design-system";
+import { ChevronDown, Phone } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
 import { deleteCall, fetchMeetings, startCall } from "./page-utils";
 
 const noChanges = () => () => undefined;

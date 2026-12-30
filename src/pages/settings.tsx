@@ -1,9 +1,9 @@
 "use client";
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Alert, EmptyState, List, ListRow, Panel, Radio, SkeletonRows } from "@mailflare/plugin-sdk/host/design-system";
-import { AppSlot } from "@mailflare/plugin-sdk/host/plugins/app-pages";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
+import { Alert, EmptyState, List, ListRow, Panel, Radio, SkeletonRows } from "@genius/workspace-plugin-sdk/host/design-system";
+import { AppSlot } from "@genius/workspace-plugin-sdk/host/plugins/app-pages";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
 import { fetchVideoSettings, saveVideoProvider } from "./settings-utils";
 
 /** The provider choice. It works while the app is off, so a provider can be chosen before the app is switched on. */
